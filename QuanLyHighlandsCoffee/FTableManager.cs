@@ -27,5 +27,16 @@ namespace QuanLyHighlandsCoffee
             FAcountProfile f = new FAcountProfile();
             f.ShowDialog();
         }
+
+        private void adminToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FAdmin f = new FAdmin();
+            f.ShowDialog();
+        }
+
+        private void lsvBill_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

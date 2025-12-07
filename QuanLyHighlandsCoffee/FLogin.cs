@@ -44,5 +44,13 @@ namespace QuanLyHighlandsCoffee
             f.ShowDialog();
             this.Show();
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            FTableManager f = new FTableManager();
+            this.Hide();
+            f.ShowDialog();
+            this.Show();
+        }
     }
 }
